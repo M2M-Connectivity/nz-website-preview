@@ -10,9 +10,7 @@ The ZIP intentionally excludes `.git`, macOS resource files, credentials and une
 
 ## Included update
 
-16 encrypted pages: all 13 public sitemap destinations, plus catalogue, demo CMS and 404 route. Updated navigation, expanded onboarding forms, partner enquiries, hardware guidance, coverage links, Privacy and Terms reference pages. Pricing and customer stories retain their documented content limitations.
-
-The customer-journey audit requested after the sitemap release has not been completed. This package contains the tested sitemap-aligned release, not an unverified claim of completed end-to-end production journeys.
+Version 11 includes 16 encrypted pages, four interactive homepage scenes, refreshed navigation and responsive styles. The demo CMS is still accessible at /nz-website-preview/admin/ but no longer linked in the public navigation.
 
 ## Email and CMS boundaries
 
